@@ -4,6 +4,10 @@
 
 Pelican Panel — open-source game server management panel with a clean UI, egg-based server templates, and multi-server support. Self-host your game servers with automated deployment, monitoring, and user management.
 
+![Pelican Panel](assets/screenshot.webp)
+
+*Screenshot from the upstream Pelican project.*
+
 ## Source Repository
 
 [https://github.com/INAPP-Mobile/pelican](https://github.com/INAPP-Mobile/pelican)
