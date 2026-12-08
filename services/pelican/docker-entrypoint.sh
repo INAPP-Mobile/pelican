@@ -151,7 +151,7 @@ if [ "${APP_INSTALLED}" != "true" ]; then
   set_env APP_INSTALLED "true"
   echo "Creating admin user..."
   php /create-admin.php || echo "WARNING: admin creation failed"
-  echo "Admin credentials: ${ADMIN_USERNAME:-admin} / ${ADMIN_PASSWORD:-password}"
+  echo "Admin user seeded (username: ${ADMIN_USERNAME:-admin}); password is the ADMIN_PASSWORD variable value, or the generated password logged above if unset."
   php artisan p:plugin:composer
 else
   echo "Panel already installed (APP_INSTALLED=true)"

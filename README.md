@@ -23,7 +23,7 @@ Panel data persists on a Railway volume mounted at `/pelican-data` — configs, 
 **First-run setup: none.** The entrypoint runs migrations and seeds automatically on boot, then creates an admin account:
 
 - **Username:** `admin`
-- **Password:** `password`
+- **Password:** the value of the `ADMIN_PASSWORD` variable (auto-generated at deploy; if you clear it, a random password is generated and shown once in the deploy logs)
 
 Log in and change the admin credentials from the settings page immediately after your first deploy.
 

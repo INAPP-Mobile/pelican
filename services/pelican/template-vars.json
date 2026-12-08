@@ -119,7 +119,7 @@
   },
   "ADMIN_PASSWORD": {
     "name": "ADMIN_PASSWORD",
-    "defaultValue": "password",
-    "description": "Initial admin password (CHANGE AFTER FIRST LOGIN)"
+    "defaultValue": "${{secret(16)}}",
+    "description": "Initial admin password (auto-generated; change after first login)"
   }
 }
