@@ -1,9 +1,9 @@
-FROM ghcr.io/pelican/panel:v1.0.0-rc.2
+FROM ghcr.io/pelican/panel:v1.0.0@sha256:cda1dd6fd0382b7711d0c1ded756ee68575353254718804c9b289a0ab391971d
 
 USER root
 
 # Force cache invalidation: change this value to bust the build cache
-ARG CACHE_BUST=20260904t0310
+ARG CACHE_BUST=20261214-v100
 
 COPY docker-entrypoint.sh /entrypoint.sh
 COPY create-admin.php /create-admin.php
